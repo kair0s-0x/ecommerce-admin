@@ -17,6 +17,7 @@ let schema = yup.object().shape({
 const AddBrand = () => {
   const dispatch = useDispatch();
   const navigate = useNavigate();
+
   const formik = useFormik({
     initialValues: {
       title: "",
@@ -28,7 +29,6 @@ const AddBrand = () => {
   });
 
   const newBrand = useSelector((state) => state.brand);
-
   const { isSuccess, isError, isLoading, createdBrand, message } = newBrand;
 
   useEffect(() => {
@@ -74,15 +74,17 @@ const AddBrand = () => {
               name="title"
               value={formik.values.title}
               i_id="title"
-              onChange={formik.handleChange("title")}
-              onBlur={formik.handleBlur("title")}
+              onChange={formik.handleChange}
+              onBlur={formik.handleBlur}
             />
             {formik.touched.title && formik.errors.title ? (
               <div className="text-danger">{formik.errors.title}</div>
             ) : null}
           </div>
           <div className="">
-            <button className="btn btn-success py-2 px-4">Add Brand</button>
+            <button type="submit" className="btn btn-success py-2 px-4">
+              Add Brand
+            </button>
           </div>
         </form>
       </div>
