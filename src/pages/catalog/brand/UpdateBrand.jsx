@@ -37,12 +37,12 @@ const UpdateBrand = () => {
   }, [dispatch, brandId]);
 
   const brandState = useSelector((state) => state.brand);
-  const { brandTitle, updatedBrand, isSuccess, isError, isLoading, message } =
+  const { brandById, updatedBrand, isSuccess, isError, isLoading, message } =
     brandState;
 
   useEffect(() => {
-    formik.setFieldValue("title", brandTitle);
-  }, [brandTitle]);
+    formik.setFieldValue("title", brandById?.title);
+  }, [brandById]);
 
   useEffect(() => {
     if (isLoading) {

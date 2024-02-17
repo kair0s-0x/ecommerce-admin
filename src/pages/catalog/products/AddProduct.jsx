@@ -222,8 +222,8 @@ const AddProduct = () => {
               label="Enter Product Name"
               value={formik.values.title}
               i_id="title"
-              onChange={formik.handleChange("title")}
-              onBlur={formik.handleBlur("title")}
+              onChange={formik.handleChange}
+              onBlur={formik.handleBlur}
             />
             {formik.touched.title && formik.errors.title ? (
               <div className="text-danger">{formik.errors.title}</div>
@@ -247,8 +247,8 @@ const AddProduct = () => {
               i_id="price"
               name="price"
               value={formik.values.price}
-              onChange={formik.handleChange("price")}
-              onBlur={formik.handleBlur("price")}
+              onChange={formik.handleChange}
+              onBlur={formik.handleBlur}
             />
             {formik.touched.price && formik.errors.price ? (
               <div className="text-danger">{formik.errors.price}</div>
@@ -257,8 +257,8 @@ const AddProduct = () => {
           <div className="">
             <select
               name="brand"
-              onChange={formik.handleChange("brand")}
-              onBlur={formik.handleBlur("brand")}
+              onChange={formik.handleChange}
+              onBlur={formik.handleBlur}
               value={formik.values.brand}
               className="form-control py-3"
               id=""
@@ -279,8 +279,8 @@ const AddProduct = () => {
           <div className="">
             <select
               name="category"
-              onChange={formik.handleChange("category")}
-              onBlur={formik.handleBlur("category")}
+              onChange={formik.handleChange}
+              onBlur={formik.handleBlur}
               value={formik.values.category}
               className="form-control py-3"
               id=""
@@ -308,7 +308,7 @@ const AddProduct = () => {
               placeholder="Select Colors"
               defaultValue={color}
               onChange={(value) => handleColors(value)}
-              onBlur={formik.handleBlur("color")}
+              onBlur={formik.handleBlur}
               options={colorOptions}
             />
             {formik.touched.color && formik.errors.color ? (
@@ -325,7 +325,7 @@ const AddProduct = () => {
               placeholder="Select Tags"
               defaultValue={tag}
               onChange={(value) => handleTags(value)}
-              onBlur={formik.handleBlur("tags")}
+              onBlur={formik.handleBlur}
               options={tagsOptions}
             />
             {formik.touched.color && formik.errors.color ? (
@@ -341,8 +341,8 @@ const AddProduct = () => {
               required={true}
               name="quantity"
               value={formik.values.quantity}
-              onChange={formik.handleChange("quantity")}
-              onBlur={formik.handleBlur("quantity")}
+              onChange={formik.handleChange}
+              onBlur={formik.handleBlur}
             />
             {formik.touched.quantity && formik.errors.quantity ? (
               <div className="text-danger">{formik.errors.quantity}</div>
